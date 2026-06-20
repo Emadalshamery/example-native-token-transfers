@@ -28,7 +28,7 @@
     "@types/jest": "^29.5.12",
     "@types/node": "^20.12.2",
     "@wormhole-foundation/wormchain-sdk": "^0.0.1",
-    "ethers": "^6.5.1",
+    "ethers": "^6.17.0",
     "ts-jest": "^29.1.2",
     "tsx": "^4.7.2",
     "typescript": "^5.1.1"
